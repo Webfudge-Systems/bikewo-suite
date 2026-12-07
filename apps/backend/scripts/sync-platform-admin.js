@@ -16,7 +16,7 @@ const { seedPlatformAdmin } = require('../database/seeds/platform-admin');
 
 async function main() {
   const resetPassword = process.argv.includes('--reset-password');
-  const email = (process.env.PLATFORM_ADMIN_EMAIL || 'admin@bikewo.com').trim().toLowerCase();
+  const email = (process.env.PLATFORM_ADMIN_EMAIL || 'admin@bikewo.in').trim().toLowerCase();
 
   if (resetPassword) {
     process.env.PLATFORM_ADMIN_RESET_PASSWORD = 'true';

@@ -349,7 +349,7 @@ export default function EventsPage() {
                 {eventsLoading ? (
                   <div className="text-center py-14 flex flex-col items-center gap-3">
                     <Loader2 className="h-10 w-10 text-brand-primary animate-spin" />
-                    <p className="text-sm text-gray-600">Loading events from bikewo.com…</p>
+                    <p className="text-sm text-gray-600">Loading events from bikewo.in…</p>
                   </div>
                 ) : filteredEvents.length === 0 ? (
                   <div className="text-center py-14">

@@ -40,4 +40,4 @@ User-agent: TelegramBot
 Allow: /
 
 # Sitemap reference
-Sitemap: https://client.bikewo.com/sitemap.xml
+Sitemap: https://client.bikewo.in/sitemap.xml

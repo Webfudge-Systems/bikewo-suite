@@ -16,12 +16,12 @@
 | App | URL |
 |-----|-----|
 | API | `https://bikewo-suite-production.up.railway.app` |
-| Landing | `https://bikewo.com` |
-| CRM | `https://crm.bikewo.com` |
-| PM | `https://pm.bikewo.com` |
-| Accounts | `https://accounts.bikewo.com` |
+| Landing | `https://bikewo.in` |
+| CRM | `https://crm.bikewo.in` |
+| PM | `https://pm.bikewo.in` |
+| Accounts | `https://accounts.bikewo.in` |
 | Orbit | `https://orbit.10x1.webfudge.in` |
-| Portal | `https://portal.bikewo.com` |
+| Portal | `https://portal.bikewo.in` |
 
 ## Deploy order
 

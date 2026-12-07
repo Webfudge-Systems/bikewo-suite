@@ -1,5 +1,5 @@
 const PRODUCTION_STRAPI_URL = 'https://bikewo-suite-production.up.railway.app';
-const PRODUCTION_WEBSITE_URL = 'https://bikewo.com';
+const PRODUCTION_WEBSITE_URL = 'https://bikewo.in';
 
 const strapiBaseUrl =
     process.env.NEXT_PUBLIC_API_URL ||

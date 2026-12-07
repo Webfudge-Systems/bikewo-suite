@@ -6,7 +6,7 @@ class Config {
     constructor() {
         this.allowedDomains = [
             'bikewo-suite-production.up.railway.app',
-            'bikewo.com',
+            'bikewo.in',
             'localhost',
             '127.0.0.1'
         ];

@@ -43,7 +43,7 @@ npm run backfill:org-user-memberships:dry-run
 npm run backfill:org-user-memberships
 ```
 
-Refresh **Fudge Base → Users** (hard refresh). `admin@bikewo.com` → Admin; team `@bikewo.com` users → Member.
+Refresh **Fudge Base → Users** (hard refresh). `admin@bikewo.in` → Admin; team `@bikewo.in` users → Member.
 
 **Departments** column still shows "None" until departments are assigned per user (Accounts → edit user → departments). That is separate from membership backfill.
 

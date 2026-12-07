@@ -28,9 +28,9 @@ Your complete guide to the Webfudge Platform documentation.
 | -------------------------------------- | --------------------------- | --------- | --------- |
 | **[COMMANDS.md](./COMMANDS.md)**       | Complete command reference  | 15 min    | 🟡 Medium |
 | **[ENVIRONMENT.md](./ENVIRONMENT.md)** | Environment variables guide | 15 min    | 🟡 Medium |
-| **[ENV_FILES.md](./ENV_FILES.md)** | `.env.example` / `.env.local` / `.env.production` per app, `*.bikewo.com` URLs | 5 min | 🔴 High |
+| **[ENV_FILES.md](./ENV_FILES.md)** | `.env.example` / `.env.local` / `.env.production` per app, `*.bikewo.in` URLs | 5 min | 🔴 High |
 | **[WEBFUDGE_SYSTEMS_DEPLOYMENT_GUIDE.md](./WEBFUDGE_SYSTEMS_DEPLOYMENT_GUIDE.md)** | **From-scratch deploy**: GitHub Webfudge Systems org repo, existing Railway `bikewo-suite`, new Vercel team projects, Postgres paths (keep / import / empty) | 30 min | 🔴 High |
-| **[BIKEWO_PRODUCTION_DEPLOYMENT_GUIDE.md](./BIKEWO_PRODUCTION_DEPLOYMENT_GUIDE.md)** | Production quick reference (`*.bikewo.com`) — points to Webfudge Systems guide for full setup | 10 min | 🔴 High |
+| **[BIKEWO_PRODUCTION_DEPLOYMENT_GUIDE.md](./BIKEWO_PRODUCTION_DEPLOYMENT_GUIDE.md)** | Production quick reference (`*.bikewo.in`) — points to Webfudge Systems guide for full setup | 10 min | 🔴 High |
 | **[ACCOUNTS_PRODUCTION_DEPLOY.md](./ACCOUNTS_PRODUCTION_DEPLOY.md)** | Accounts app production deploy (env, build, run) | 5 min | 🟡 Medium |
 | **[RAILWAY_STRAPI_DEPLOY.md](./RAILWAY_STRAPI_DEPLOY.md)** | Strapi on Railway: Postgres variables, SSL, pool, crash-loop fixes | 5 min | 🔴 High |
 
@@ -56,8 +56,8 @@ Your complete guide to the Webfudge Platform documentation.
 | **[LEAD_COMPANY_SHORT_FORM.md](./LEAD_COMPANY_SHORT_FORM.md)**                                             | Add New Lead Company: Short vs Detailed form toggle for quick create vs full capture |
 | **[FUDGE_SUITE_BRANDING.md](./FUDGE_SUITE_BRANDING.md)**                                                 | Fudge Suite (Option A) branding across CRM, PM, Accounts, Books — BikeWo-primary product names with Webfudge Systems creator credit                                  |
 | **[WEBFUDGE_SYSTEMS_DEPLOYMENT_GUIDE.md](./WEBFUDGE_SYSTEMS_DEPLOYMENT_GUIDE.md)**                       | Full from-scratch: Webfudge Systems GitHub + Vercel, Railway reconnect, Postgres migrate/keep/empty                                                                           |
-| **[BIKEWO_PRODUCTION_DEPLOYMENT_GUIDE.md](./BIKEWO_PRODUCTION_DEPLOYMENT_GUIDE.md)**                 | Production quick reference and `*.bikewo.com` layout                                                                                                                        |
-| **[LOCAL_DB_RESET.md](./LOCAL_DB_RESET.md)**                                                             | Wipe local SQLite, re-seed platform admin (`admin@bikewo.com`), fix `isPlatformAdmin` + Orbit login                                                                           |
+| **[BIKEWO_PRODUCTION_DEPLOYMENT_GUIDE.md](./BIKEWO_PRODUCTION_DEPLOYMENT_GUIDE.md)**                 | Production quick reference and `*.bikewo.in` layout                                                                                                                        |
+| **[LOCAL_DB_RESET.md](./LOCAL_DB_RESET.md)**                                                             | Wipe local SQLite, re-seed platform admin (`admin@bikewo.in`), fix `isPlatformAdmin` + Orbit login                                                                           |
 | **[ACCOUNTS_GREENWAYS_PARITY.md](./ACCOUNTS_GREENWAYS_PARITY.md)**                                       | Fudge Base aligned with Greenways accounts: departments, teams, users+depts, security, billing, backend APIs                                                                      |
 | **[ACCOUNTS_USER_REMOVE_AND_TRANSFER.md](./ACCOUNTS_USER_REMOVE_AND_TRANSFER.md)**                       | Remove user from org, suspend with required assignment transfer (CRM, PM, departments, teams, owner)                                                                            |
 | **[SHARED_COMPONENT_CLEANUP_2026.md](./SHARED_COMPONENT_CLEANUP_2026.md)**                               | CRM dashboard charts → `@webfudge/ui`; shared `QuickActionsFab`; Accounts status badge via `Badge`; missing `.env.example` files for PM, Books, VLM |

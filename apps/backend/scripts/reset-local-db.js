@@ -46,4 +46,4 @@ if (removed === 0) {
 console.log('\nNext steps:');
 console.log('  1. npm run dev:backend   (recreates DB + runs seeds)');
 console.log('  2. npm run dev           (restart frontend apps)');
-console.log('  3. Orbit login: admin@bikewo.com / BikeWoAdmin@2025\n');
+console.log('  3. Orbit login: admin@bikewo.in / BikeWoAdmin@2025\n');

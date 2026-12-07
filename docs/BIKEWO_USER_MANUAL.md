@@ -35,11 +35,11 @@ BikeWo is a connected business platform by **Webfudge Systems**. Instead of jugg
 | App | Product name | Who uses it | Typical URL |
 | --- | --- | --- | --- |
 | **Orbit** | Orbit (by Webfudge Systems) | Platform operators only | `orbit.10x1.webfudge.in` |
-| **Fudge Base** | Fudge Base | Org admins, HR, IT | `accounts.bikewo.com` |
-| **Fudge Grow** | Fudge Grow | Sales, account managers | `crm.bikewo.com` |
-| **Fudge Work** | Fudge Work | Project managers, delivery teams | `pm.bikewo.com` |
-| **Landing** | bikewo.com | Public visitors, community members | `bikewo.com` |
-| **Client Portal** | BikeWo Client Portal | Your clients and their teams | `portal.bikewo.com` |
+| **Fudge Base** | Fudge Base | Org admins, HR, IT | `accounts.bikewo.in` |
+| **Fudge Grow** | Fudge Grow | Sales, account managers | `crm.bikewo.in` |
+| **Fudge Work** | Fudge Work | Project managers, delivery teams | `pm.bikewo.in` |
+| **Landing** | bikewo.in | Public visitors, community members | `bikewo.in` |
+| **Client Portal** | BikeWo Client Portal | Your clients and their teams | `portal.bikewo.in` |
 
 > **Note:** Fudge Books (finance/accounting) is part of the suite but is **not covered** in this manual.
 
@@ -69,11 +69,11 @@ Landing (public) → signup, events, communities → hands off to Client Portal
 | --- | --- | --- |
 | **API (Strapi)** | `https://bikewo-suite-production.up.railway.app` | `/admin` (Strapi super-admin panel) |
 | **Orbit** | `https://orbit.10x1.webfudge.in` | `/login` |
-| **Fudge Base** | `https://accounts.bikewo.com` | `/login` |
-| **Fudge Grow** | `https://crm.bikewo.com` | `/login` |
-| **Fudge Work** | `https://pm.bikewo.com` | `/login` |
-| **Landing** | `https://bikewo.com` | `/auth` (public) · `/admin/login` (CMS) |
-| **Client Portal** | `https://portal.bikewo.com` | `/auth` |
+| **Fudge Base** | `https://accounts.bikewo.in` | `/login` |
+| **Fudge Grow** | `https://crm.bikewo.in` | `/login` |
+| **Fudge Work** | `https://pm.bikewo.in` | `/login` |
+| **Landing** | `https://bikewo.in` | `/auth` (public) · `/admin/login` (CMS) |
+| **Client Portal** | `https://portal.bikewo.in` | `/auth` |
 
 **Local development ports:** Landing `3000` · CRM `3001` · Client Portal `3002` · Accounts `3003` · Orbit `3004` · PM `3005` · Strapi `1337`
 
@@ -81,8 +81,8 @@ Landing (public) → signup, events, communities → hands off to Client Portal
 
 | System | Who | Email | Default password | Auth backend |
 | --- | --- | --- | --- | --- |
-| **Orbit** | Platform super-admin | `admin@bikewo.com` | `BikeWoAdmin@2025` | Strapi `platform-login` |
-| **Landing CMS** | Content admin | `admin@bikewo.com` | `password1234` | Firebase Auth |
+| **Orbit** | Platform super-admin | `admin@bikewo.in` | `BikeWoAdmin@2025` | Strapi `platform-login` |
+| **Landing CMS** | Content admin | `admin@bikewo.in` | `password1234` | Firebase Auth |
 | **Landing CMS** | Content admin (alt) | `bikewoadmin@xmc.com` | *(set in Firebase)* | Firebase Auth |
 | **Fudge Grow / Work / Base** | Org owner (new org) | Set when creating org in Orbit | Set in Orbit create form | Strapi org login |
 | **Fudge Grow / Work / Base** | Team members (XMC bulk) | User’s work email | `Xtr@<FirstName>#XWK` | Strapi org login |
@@ -90,7 +90,7 @@ Landing (public) → signup, events, communities → hands off to Client Portal
 | **Client Portal** | Client contact | CRM contact email | Set via website signup or CRM | Strapi `client/login` |
 | **Strapi admin panel** | API super-admin | Created on first visit to `/admin` | Set during first-time setup | Strapi admin JWT |
 
-**Excluded from bulk password script:** `admin@xmc.com` and `admin@bikewo.com` keep their own credentials.
+**Excluded from bulk password script:** `admin@xmc.com` and `admin@bikewo.in` keep their own credentials.
 
 **XMC bulk password examples:**
 
@@ -105,7 +105,7 @@ Landing (public) → signup, events, communities → hands off to Client Portal
 | Field | Value |
 | --- | --- |
 | URL | `https://orbit.10x1.webfudge.in/login` (local: `http://localhost:3004/login`) |
-| Email | `admin@bikewo.com` |
+| Email | `admin@bikewo.in` |
 | Password | `BikeWoAdmin@2025` (local seed default) |
 
 Production password is set via `PLATFORM_ADMIN_PASSWORD` in `apps/backend/.env`.
@@ -140,9 +140,9 @@ All three workspace apps share the **same Strapi user account** per organization
 
 | App | Production URL |
 | --- | --- |
-| Fudge Grow (CRM) | `https://crm.bikewo.com/login` |
-| Fudge Work (PM) | `https://pm.bikewo.com/login` |
-| Fudge Base (Accounts) | `https://accounts.bikewo.com/login` |
+| Fudge Grow (CRM) | `https://crm.bikewo.in/login` |
+| Fudge Work (PM) | `https://pm.bikewo.in/login` |
+| Fudge Base (Accounts) | `https://accounts.bikewo.in/login` |
 
 **First login after Orbit creates your org:** Use the **owner email and password** you entered on the Orbit “Create organization” form.
 
@@ -154,8 +154,8 @@ The landing **content admin panel** (`/admin/*`) uses **Firebase Authentication*
 
 | Field | Value |
 | --- | --- |
-| URL | `https://bikewo.com/admin/login` |
-| Allowed admin emails | `admin@bikewo.com`, `bikewoadmin@xmc.com` (configurable via `NEXT_PUBLIC_ADMIN_EMAILS`) |
+| URL | `https://bikewo.in/admin/login` |
+| Allowed admin emails | `admin@bikewo.in`, `bikewoadmin@xmc.com` (configurable via `NEXT_PUBLIC_ADMIN_EMAILS`) |
 | Default seeded password | `password1234` |
 
 **Seed or reset the Firebase CMS admin:**
@@ -167,7 +167,7 @@ npm run seed:firebase-admin -w @bikewo/landing
 Optional env overrides in `apps/landing/.env.local`:
 
 ```env
-FIREBASE_ADMIN_EMAIL=admin@bikewo.com
+FIREBASE_ADMIN_EMAIL=admin@bikewo.in
 FIREBASE_ADMIN_PASSWORD=password1234
 ```
 
@@ -189,7 +189,7 @@ Website visitors sign up or sign in at **`/auth`**. This uses the Strapi backend
 
 | Field | Details |
 | --- | --- |
-| URL | `https://portal.bikewo.com/auth` |
+| URL | `https://portal.bikewo.in/auth` |
 | Email | Must match a CRM **contact** with active **client-portal-access** |
 | Password | Set during website signup sync or provisioned by your account manager |
 
@@ -261,7 +261,7 @@ From **Fudge Base → App Access**, you can see which apps your role can open. U
 #### Step 1 — Sign in to Orbit ✅
 
 1. Go to your Orbit URL (e.g. `orbit.10x1.webfudge.in/login`).
-2. Enter platform admin credentials — see [§2.3](#23-orbit-platform-admin-login) (`admin@bikewo.com` / `BikeWoAdmin@2025` locally).
+2. Enter platform admin credentials — see [§2.3](#23-orbit-platform-admin-login) (`admin@bikewo.in` / `BikeWoAdmin@2025` locally).
 3. On success → you are redirected to **Organizations** (`/organizations`).
 4. If you are already signed in as a platform admin, visiting `/` or `/login` sends you straight to `/organizations`.
 
@@ -369,7 +369,7 @@ Use **Sign out** in the Orbit sidebar → session cleared → return to `/login`
 
 ## 5. Fudge Base — Organization administration
 
-**Fudge Base** (`accounts.bikewo.com`) is where org admins manage people, permissions, structure, security, and billing.
+**Fudge Base** (`accounts.bikewo.in`) is where org admins manage people, permissions, structure, security, and billing.
 
 ### 5.1 Navigation
 
@@ -484,7 +484,7 @@ Users without edit permission see a read-only view.
 
 ## 6. Fudge Grow — Sales CRM
 
-**Fudge Grow** (`crm.bikewo.com`) is the sales workspace for leads, pipeline, clients, proposals, invoices, meetings, and automations.
+**Fudge Grow** (`crm.bikewo.in`) is the sales workspace for leads, pipeline, clients, proposals, invoices, meetings, and automations.
 
 ### 6.1 Navigation overview
 
@@ -708,7 +708,7 @@ New Lead → Qualify → Create Deal → Send Proposal
 
 ## 7. Fudge Work — Project management
 
-**Fudge Work** (`pm.bikewo.com`) is the delivery workspace for projects, tasks, team collaboration, and client accounts.
+**Fudge Work** (`pm.bikewo.in`) is the delivery workspace for projects, tasks, team collaboration, and client accounts.
 
 ### 7.1 Navigation overview
 
@@ -850,7 +850,7 @@ Members can only change **status** on tasks assigned to them (not full field edi
 
 ## 8. BikeWo Landing — Public website & CMS
 
-**bikewo.com** is the public marketing site for prospects, community members, and event attendees. It has **two separate login systems**:
+**bikewo.in** is the public marketing site for prospects, community members, and event attendees. It has **two separate login systems**:
 
 | Area | URL | Auth | Purpose |
 | --- | --- | --- | --- |
@@ -947,7 +947,7 @@ The landing site can run in two data modes (controlled by `NEXT_PUBLIC_USE_CMS_D
 
 ```env
 NEXT_PUBLIC_USE_CMS_DATA=true
-NEXT_PUBLIC_ADMIN_EMAILS=admin@bikewo.com,bikewoadmin@xmc.com
+NEXT_PUBLIC_ADMIN_EMAILS=admin@bikewo.in,bikewoadmin@xmc.com
 NEXT_PUBLIC_FIREBASE_API_KEY=...
 NEXT_PUBLIC_FIREBASE_PROJECT_ID=...
 NEXT_PUBLIC_CLOUDINARY_CLOUD_NAME=...
@@ -958,10 +958,10 @@ LANDING_SIGNUP_SECRET=...   # must match Strapi backend
 
 ### 8.7 CMS admin — sign in & access
 
-1. Go to **`https://bikewo.com/admin/login`**
+1. Go to **`https://bikewo.in/admin/login`**
 2. Sign in with a Firebase admin account (email must be in `NEXT_PUBLIC_ADMIN_EMAILS`)
 3. Default credentials — see [§2.5](#25-landing-cms-admin-login-firebase):
-   - Email: `admin@bikewo.com`
+   - Email: `admin@bikewo.in`
    - Password: `password1234`
 4. On success → redirected to `/admin/dashboard`
 5. Non-admin Firebase users are rejected with “Access denied. Admin privileges required.”
@@ -1144,7 +1144,7 @@ Sign in at /admin/login
 
 When someone registers on the landing site:
 
-1. Account created on bikewo.com.
+1. Account created on bikewo.in.
 2. Backend creates a **client account** in your CRM org (secured API).
 3. Primary contact and onboarding project may be provisioned automatically.
 4. User can open Client Portal from their profile.
@@ -1276,7 +1276,7 @@ Type `@` followed by a name to notify a teammate.
 - Verify Firebase env vars are set on the landing app.
 - Run `npm run seed:firebase-admin -w @bikewo/landing`.
 - Confirm your email is listed in `NEXT_PUBLIC_ADMIN_EMAILS`.
-- Default: `admin@bikewo.com` / `password1234` — see [§2.5](#25-landing-cms-admin-login-firebase).
+- Default: `admin@bikewo.in` / `password1234` — see [§2.5](#25-landing-cms-admin-login-firebase).
 
 ### Landing public `/auth` login fails
 
@@ -1322,7 +1322,7 @@ Type `@` followed by a name to notify a teammate.
 
 ### Where do I manage users and billing?
 
-- **Users, roles, security:** Fudge Base (`accounts.bikewo.com`)
+- **Users, roles, security:** Fudge Base (`accounts.bikewo.in`)
 - **Billing:** Fudge Base → Billing (payment gateway coming soon)
 - **New organizations:** Orbit (platform admin only)
 
@@ -1332,10 +1332,10 @@ Type `@` followed by a name to notify a teammate.
 
 | I want to… | Go to… |
 | --- | --- |
-| **Sign in to Orbit** | `orbit.10x1.webfudge.in/login` · `admin@bikewo.com` / `BikeWoAdmin@2025` |
+| **Sign in to Orbit** | `orbit.10x1.webfudge.in/login` · `admin@bikewo.in` / `BikeWoAdmin@2025` |
 | **Sign in to CRM / PM / Accounts** | App URL `/login` · org email + password (or `Xtr@<FirstName>#XWK`) |
-| **Sign in to Landing CMS** | `bikewo.com/admin/login` · `admin@bikewo.com` / `password1234` |
-| **Sign in to Client Portal** | `portal.bikewo.com/auth` · CRM contact email + portal password |
+| **Sign in to Landing CMS** | `bikewo.in/admin/login` · `admin@bikewo.in` / `password1234` |
+| **Sign in to Client Portal** | `portal.bikewo.in/auth` · CRM contact email + portal password |
 | Create a new company (tenant) | **Orbit** → New organization ✅ |
 | Manage landing events/content | **Landing CMS** → `/admin/dashboard` |
 | Invite a team member | **Fudge Base** → Users → Invite |
@@ -1350,7 +1350,7 @@ Type `@` followed by a name to notify a teammate.
 | Manage my tasks | **Fudge Work** → My Tasks |
 | Message a colleague | **Fudge Work** → Message |
 | See all org activity | **Fudge Base** → Audit Logs |
-| Register for an event | **bikewo.com** → Events → Register |
+| Register for an event | **bikewo.in** → Events → Register |
 | Client views their project | **Client Portal** → Projects |
 
 ---

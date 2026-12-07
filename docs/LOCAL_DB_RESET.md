@@ -16,7 +16,7 @@ Clears the development SQLite database and re-seeds apps, modules, and the platf
 
 | Field | Value |
 |-------|--------|
-| Email | `admin@bikewo.com` |
+| Email | `admin@bikewo.in` |
 | Password | `BikeWoAdmin@2025` |
 
 Set `PLATFORM_ADMIN_RESET_PASSWORD=true` in `apps/backend/.env` to re-hash the admin password without wiping the DB. Set to `false` after the first successful login.

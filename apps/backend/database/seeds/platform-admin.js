@@ -6,7 +6,7 @@ const { uniqueUsernameFromEmail } = require('../../src/utils/user-username');
  * Seed the BikeWo platform super-admin user.
  *
  * Credentials are read from environment variables with sensible defaults:
- *   PLATFORM_ADMIN_EMAIL    (default: admin@bikewo.com)
+ *   PLATFORM_ADMIN_EMAIL    (default: admin@bikewo.in)
  *   PLATFORM_ADMIN_PASSWORD (default: BikeWoAdmin@2025)
  *
  * Set PLATFORM_ADMIN_RESET_PASSWORD=true to re-hash the password on an existing user.
@@ -14,7 +14,7 @@ const { uniqueUsernameFromEmail } = require('../../src/utils/user-username');
  */
 
 async function seedPlatformAdmin(strapi) {
-  const email = (process.env.PLATFORM_ADMIN_EMAIL || 'admin@bikewo.com').trim().toLowerCase();
+  const email = (process.env.PLATFORM_ADMIN_EMAIL || 'admin@bikewo.in').trim().toLowerCase();
   const password = process.env.PLATFORM_ADMIN_PASSWORD || 'BikeWoAdmin@2025';
   const firstName = process.env.PLATFORM_ADMIN_FIRST_NAME || 'Platform';
   const lastName = process.env.PLATFORM_ADMIN_LAST_NAME || 'Admin';

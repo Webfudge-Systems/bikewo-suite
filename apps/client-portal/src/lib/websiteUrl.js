@@ -1,5 +1,5 @@
 /** Production bikewo marketing site (Next.js + Firebase events API). */
-export const PRODUCTION_WEBSITE_URL = "https://bikewo.com";
+export const PRODUCTION_WEBSITE_URL = "https://bikewo.in";
 
 const DEV_LOCAL_WEBSITE_URL = "http://localhost:3000";
 

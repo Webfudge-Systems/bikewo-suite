@@ -176,6 +176,6 @@ This creates `bikewo-linkedin-extension.zip` ready for Chrome Web Store submissi
 For issues or questions:
 - Check README.md
 - Review troubleshooting guide
-- Contact support: support@bikewo.com
+- Contact support: support@bikewo.in
 
 

@@ -86,7 +86,7 @@ The extension validates API URLs to ensure security:
 ### Allowed Domains
 
 - `bikewo-suite-production.up.railway.app`
-- `bikewo.com`
+- `bikewo.in`
 - `localhost` (development only)
 - `127.0.0.1` (development only)
 
@@ -115,7 +115,7 @@ The extension validates API URLs to ensure security:
 ```javascript
 // In Options page:
 // 1. Select "Production" environment (for HTTPS requirement)
-// 2. Enter custom URL: https://staging.bikewo.com
+// 2. Enter custom URL: https://staging.bikewo.in
 // 3. Save configuration
 ```
 

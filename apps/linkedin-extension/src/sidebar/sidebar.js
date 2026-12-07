@@ -228,7 +228,7 @@ class SidebarController {
         const logoBtn = document.getElementById('bikewo-logo-btn');
         if (logoBtn) {
             logoBtn.addEventListener('click', async () => {
-                const crmUrl = 'https://crm.bikewo.com/sales/contacts';
+                const crmUrl = 'https://crm.bikewo.in/sales/contacts';
                 chrome.tabs.create({ url: crmUrl });
             });
         }
@@ -415,7 +415,7 @@ class SidebarController {
         if (crmBtn) {
             crmBtn.addEventListener('click', async () => {
                 // Navigate directly to the contacts list so the user sees imported leads
-                const crmUrl = 'https://crm.bikewo.com/sales/contacts';
+                const crmUrl = 'https://crm.bikewo.in/sales/contacts';
                 chrome.tabs.create({ url: crmUrl });
             });
         }
@@ -453,7 +453,7 @@ class SidebarController {
         const openCrmButton = document.getElementById('bikewo-open-crm');
         if (openCrmButton && !openCrmBtn) {
             openCrmButton.addEventListener('click', () => {
-                chrome.tabs.create({ url: 'https://crm.bikewo.com/sales/contacts' });
+                chrome.tabs.create({ url: 'https://crm.bikewo.in/sales/contacts' });
             });
         }
 
@@ -478,10 +478,10 @@ class SidebarController {
         if (viewCrmBtn) {
             viewCrmBtn.addEventListener('click', () => {
                 if (this.currentExistingContact && this.currentExistingContact.id) {
-                    const crmUrl = `https://crm.bikewo.com/sales/contacts/${this.currentExistingContact.id}`;
+                    const crmUrl = `https://crm.bikewo.in/sales/contacts/${this.currentExistingContact.id}`;
                     chrome.tabs.create({ url: crmUrl });
                 } else {
-                    chrome.tabs.create({ url: 'https://crm.bikewo.com/sales/contacts' });
+                    chrome.tabs.create({ url: 'https://crm.bikewo.in/sales/contacts' });
                 }
             });
         }

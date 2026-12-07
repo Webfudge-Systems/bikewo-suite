@@ -89,7 +89,7 @@ export const aboutContent = {
       icon: Mail,
       navDescription: "How to reach us",
       paragraphs: [
-        "For account or billing questions, reach your assigned point of contact from the sidebar, or email support@bikewo.com (placeholder).",
+        "For account or billing questions, reach your assigned point of contact from the sidebar, or email support@bikewo.in (placeholder).",
         "Office: bikewo Management Consulting Pvt. Ltd. — sample address, Bengaluru, India.",
       ],
     },
@@ -247,7 +247,7 @@ export const termsContent = {
       icon: Mail,
       navDescription: "Legal inquiries",
       paragraphs: [
-        "Questions about these terms: legal@bikewo.com (placeholder). Governing law and venue may be specified in your master services agreement.",
+        "Questions about these terms: legal@bikewo.in (placeholder). Governing law and venue may be specified in your master services agreement.",
       ],
     },
   ],

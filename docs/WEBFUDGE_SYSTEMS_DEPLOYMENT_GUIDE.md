@@ -10,7 +10,7 @@ End-to-end checklist for the **BikeWo Suite** monorepo:
 | **Railway** | Project **`bikewo-suite`**                                                          | Strapi API, Postgres, Redis |
 | **Vercel**  | Team **Webfudge Systems**                                                             | Next.js frontends           |
 
-Production frontends use **`*.bikewo.com`** (Orbit: **`orbit.10x1.webfudge.in`**). The API is hosted on **Railway** at **`bikewo-suite-production.up.railway.app`**. Env templates live in each app as `.env.example` (committed), `.env.local` (dev), and `.env.production` (secrets — **gitignored**).
+Production frontends use **`*.bikewo.in`** (Orbit: **`orbit.10x1.webfudge.in`**). The API is hosted on **Railway** at **`bikewo-suite-production.up.railway.app`**. Env templates live in each app as `.env.example` (committed), `.env.local` (dev), and `.env.production` (secrets — **gitignored**).
 
 **Env reference:** [ENV_FILES.md](./ENV_FILES.md)
 
@@ -20,12 +20,12 @@ Production frontends use **`*.bikewo.com`** (Orbit: **`orbit.10x1.webfudge.in`**
 
 | App              | Domain                        | Repo path                     | Vercel root                   |
 | ---------------- | ----------------------------- | ----------------------------- | ----------------------------- |
-| Landing          | `https://bikewo.com`        | `apps/landing`                | `apps/landing`                |
-| CRM              | `https://crm.bikewo.com`    | `apps/crm`                    | `apps/crm`                    |
-| PM               | `https://pm.bikewo.com`     | `apps/pm`                     | `apps/pm`                     |
-| Accounts         | `https://accounts.bikewo.com`   | `apps/accounts`               | `apps/accounts`               |
+| Landing          | `https://bikewo.in`        | `apps/landing`                | `apps/landing`                |
+| CRM              | `https://crm.bikewo.in`    | `apps/crm`                    | `apps/crm`                    |
+| PM               | `https://pm.bikewo.in`     | `apps/pm`                     | `apps/pm`                     |
+| Accounts         | `https://accounts.bikewo.in`   | `apps/accounts`               | `apps/accounts`               |
 | Orbit            | `https://orbit.10x1.webfudge.in`  | `apps/organization-manager`   | `apps/organization-manager`   |
-| Client portal    | `https://portal.bikewo.com` | `apps/bikewo-client-portal` | `apps/bikewo-client-portal` |
+| Client portal    | `https://portal.bikewo.in` | `apps/bikewo-client-portal` | `apps/bikewo-client-portal` |
 | API              | `https://bikewo-suite-production.up.railway.app`    | `apps/backend`                | Railway only                  |
 | Books (optional) | TBD                           | `apps/books`                  | `apps/books`                  |
 
@@ -51,12 +51,12 @@ flowchart TB
   end
 
   subgraph VER["Vercel"]
-    L[bikewo.com]
-    CRM[crm.bikewo.com]
-    PM[pm.bikewo.com]
-    ACC[accounts.bikewo.com]
+    L[bikewo.in]
+    CRM[crm.bikewo.in]
+    PM[pm.bikewo.in]
+    ACC[accounts.bikewo.in]
     ORB[orbit.10x1.webfudge.in]
-    PRT[portal.bikewo.com]
+    PRT[portal.bikewo.in]
   end
 
   subgraph RW["Railway bikewo-suite"]
@@ -229,7 +229,7 @@ TRANSFER_TOKEN_SALT=<from .env.production>
 JWT_SECRET=<from .env.production>
 ENCRYPTION_KEY=<from .env.production>
 
-PLATFORM_ADMIN_EMAIL=admin@bikewo.com
+PLATFORM_ADMIN_EMAIL=admin@bikewo.in
 PLATFORM_ADMIN_RESET_PASSWORD=false
 ```
 
@@ -238,10 +238,10 @@ PLATFORM_ADMIN_RESET_PASSWORD=false
 Optional app URL hints for emails/links:
 
 ```bash
-LANDING_APP_URL=https://bikewo.com
-CRM_APP_URL=https://crm.bikewo.com
-PM_APP_URL=https://pm.bikewo.com
-ACCOUNTS_APP_URL=https://accounts.bikewo.com
+LANDING_APP_URL=https://bikewo.in
+CRM_APP_URL=https://crm.bikewo.in
+PM_APP_URL=https://pm.bikewo.in
+ACCOUNTS_APP_URL=https://accounts.bikewo.in
 ```
 
 Troubleshooting: [RAILWAY_STRAPI_DEPLOY.md](./RAILWAY_STRAPI_DEPLOY.md)
@@ -357,12 +357,12 @@ Team: **Webfudge Systems** · Repo: **Webfudge-Systems/bikewo-suite**.
 
 | Vercel project      | Root                          | Domain                             |
 | ------------------- | ----------------------------- | ---------------------------------- |
-| `webfudge-landing`  | `apps/landing`                | `bikewo.com`, `www.bikewo.com` |
-| `webfudge-crm`      | `apps/crm`                    | `crm.bikewo.com`                 |
-| `webfudge-pm`       | `apps/pm`                     | `pm.bikewo.com`                  |
-| `webfudge-accounts` | `apps/accounts`               | `accounts.bikewo.com`                |
+| `webfudge-landing`  | `apps/landing`                | `bikewo.in`, `www.bikewo.in` |
+| `webfudge-crm`      | `apps/crm`                    | `crm.bikewo.in`                 |
+| `webfudge-pm`       | `apps/pm`                     | `pm.bikewo.in`                  |
+| `webfudge-accounts` | `apps/accounts`               | `accounts.bikewo.in`                |
 | `webfudge-orbit`    | `apps/organization-manager`   | `orbit.10x1.webfudge.in`               |
-| `webfudge-portal`   | `apps/bikewo-client-portal` | `portal.bikewo.com`              |
+| `webfudge-portal`   | `apps/bikewo-client-portal` | `portal.bikewo.in`              |
 
 ### 6.3 Environment variables
 
@@ -374,8 +374,8 @@ Reference values (no secrets in repo):
 
 ```bash
 NEXT_PUBLIC_API_URL=https://bikewo-suite-production.up.railway.app
-NEXT_PUBLIC_CRM_APP_URL=https://crm.bikewo.com
-NEXT_PUBLIC_PM_APP_URL=https://pm.bikewo.com
+NEXT_PUBLIC_CRM_APP_URL=https://crm.bikewo.in
+NEXT_PUBLIC_PM_APP_URL=https://pm.bikewo.in
 ```
 
 </details>
@@ -385,8 +385,8 @@ NEXT_PUBLIC_PM_APP_URL=https://pm.bikewo.com
 
 ```bash
 NEXT_PUBLIC_API_URL=https://bikewo-suite-production.up.railway.app
-NEXT_PUBLIC_PM_APP_URL=https://pm.bikewo.com
-NEXT_PUBLIC_CRM_APP_URL=https://crm.bikewo.com
+NEXT_PUBLIC_PM_APP_URL=https://pm.bikewo.in
+NEXT_PUBLIC_CRM_APP_URL=https://crm.bikewo.in
 ```
 
 </details>
@@ -396,8 +396,8 @@ NEXT_PUBLIC_CRM_APP_URL=https://crm.bikewo.com
 
 ```bash
 NEXT_PUBLIC_API_URL=https://bikewo-suite-production.up.railway.app
-NEXT_PUBLIC_ACCOUNTS_APP_URL=https://accounts.bikewo.com
-NEXT_PUBLIC_CRM_ORIGIN=https://crm.bikewo.com
+NEXT_PUBLIC_ACCOUNTS_APP_URL=https://accounts.bikewo.in
+NEXT_PUBLIC_CRM_ORIGIN=https://crm.bikewo.in
 ```
 
 </details>
@@ -409,10 +409,10 @@ NEXT_PUBLIC_CRM_ORIGIN=https://crm.bikewo.com
 NEXT_PUBLIC_API_URL=https://bikewo-suite-production.up.railway.app
 NEXT_PUBLIC_ORG_MANAGER_URL=https://orbit.10x1.webfudge.in
 NEXT_PUBLIC_SITE_URL=https://orbit.10x1.webfudge.in
-NEXT_PUBLIC_ACCOUNTS_APP_URL=https://accounts.bikewo.com
-NEXT_PUBLIC_PM_APP_URL=https://pm.bikewo.com
-NEXT_PUBLIC_CRM_APP_URL=https://crm.bikewo.com
-NEXT_PUBLIC_LANDING_URL=https://bikewo.com
+NEXT_PUBLIC_ACCOUNTS_APP_URL=https://accounts.bikewo.in
+NEXT_PUBLIC_PM_APP_URL=https://pm.bikewo.in
+NEXT_PUBLIC_CRM_APP_URL=https://crm.bikewo.in
+NEXT_PUBLIC_LANDING_URL=https://bikewo.in
 ```
 
 </details>
@@ -421,12 +421,12 @@ NEXT_PUBLIC_LANDING_URL=https://bikewo.com
 <summary>Landing — <code>apps/landing/.env.production</code></summary>
 
 ```bash
-NEXT_PUBLIC_BASE_URL=https://bikewo.com
-NEXT_PUBLIC_APP_URL=https://bikewo.com
+NEXT_PUBLIC_BASE_URL=https://bikewo.in
+NEXT_PUBLIC_APP_URL=https://bikewo.in
 NEXT_PUBLIC_API_URL=https://bikewo-suite-production.up.railway.app
 NEXT_PUBLIC_STRAPI_API_URL=https://bikewo-suite-production.up.railway.app/api
-NEXT_PUBLIC_CRM_PORTAL_URL=https://crm.bikewo.com
-NEXT_PUBLIC_CLIENT_PORTAL_URL=https://portal.bikewo.com
+NEXT_PUBLIC_CRM_PORTAL_URL=https://crm.bikewo.in
+NEXT_PUBLIC_CLIENT_PORTAL_URL=https://portal.bikewo.in
 # + Cloudinary, Firebase, EMAIL_* — see apps/landing/.env.production (gitignored)
 ```
 
@@ -438,7 +438,7 @@ NEXT_PUBLIC_CLIENT_PORTAL_URL=https://portal.bikewo.com
 ```bash
 NEXT_PUBLIC_API_URL=https://bikewo-suite-production.up.railway.app
 NEXT_PUBLIC_STRAPI_URL=https://bikewo-suite-production.up.railway.app
-NEXT_PUBLIC_BIKEWO_WEBSITE_URL=https://bikewo.com
+NEXT_PUBLIC_BIKEWO_WEBSITE_URL=https://bikewo.in
 NEXT_PUBLIC_USE_STRAPI=true
 ```
 
@@ -480,18 +480,18 @@ npm run build:accounts && npm run build:org-manager
 | Host                                   | Provider           |
 | -------------------------------------- | ------------------ |
 | `bikewo-suite-production.up.railway.app` | Railway default URL |
-| `bikewo.com`, `www`                  | Vercel             |
+| `bikewo.in`, `www`                  | Vercel             |
 | `crm`, `pm`, `base`, `orbit`, `portal` | Vercel per project |
 
 ### CORS
 
 `apps/backend/config/middlewares.js` already includes:
 
-- `https://bikewo.com`, `https://www.bikewo.com`
-- `https://crm.bikewo.com`, `https://pm.bikewo.com`
-- `https://accounts.bikewo.com`, `https://orbit.10x1.webfudge.in`, `https://portal.bikewo.com`
+- `https://bikewo.in`, `https://www.bikewo.in`
+- `https://crm.bikewo.in`, `https://pm.bikewo.in`
+- `https://accounts.bikewo.in`, `https://orbit.10x1.webfudge.in`, `https://portal.bikewo.in`
 - `https://bikewo-suite-production.up.railway.app`
-- Pattern: `https://*.vercel.app`, `https://*.bikewo.com`
+- Pattern: `https://*.vercel.app`, `https://*.bikewo.in`
 
 If you still serve legacy `*.webfudge.in`, add those origins and redeploy API.
 
@@ -506,7 +506,7 @@ If you still serve legacy `*.webfudge.in`, add those origins and redeploy API.
 | API      | `GET /api/apps`, `GET /api/health/redis`, Admin loads       |
 | CRM      | Login, org switch, leads/contacts, `X-Cache: HIT` on repeat |
 | PM       | Projects/tasks, no CORS errors                              |
-| Accounts | Users/roles at `accounts.bikewo.com`                          |
+| Accounts | Users/roles at `accounts.bikewo.in`                          |
 | Orbit    | Platform admin login                                        |
 | Landing  | Home, contact form                                          |
 | Portal   | Auth + dashboard                                            |
@@ -520,9 +520,9 @@ Only if you still run the old stack in parallel:
 | Old                    | New                 |
 | ---------------------- | ------------------- |
 | `api.webfudge.in`      | `bikewo-suite-production.up.railway.app`  |
-| `crm.webfudge.in`      | `crm.bikewo.com`  |
-| `pm.webfudge.in`       | `pm.bikewo.com`   |
-| `accounts.webfudge.in` | `accounts.bikewo.com` |
+| `crm.webfudge.in`      | `crm.bikewo.in`  |
+| `pm.webfudge.in`       | `pm.bikewo.in`   |
+| `accounts.webfudge.in` | `accounts.bikewo.in` |
 
 Data migration from old API: [Path B](#path-b--import-from-legacy-apiwebfudgein).
 

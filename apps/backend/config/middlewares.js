@@ -11,12 +11,12 @@ const bikewoOrigins = [
   'https://accounts.staging.bikewo.in',
   'https://portal.staging.bikewo.in',
   // legacy .com (optional during DNS cutover)
-  'https://bikewo.com',
-  'https://www.bikewo.com',
-  'https://crm.bikewo.com',
-  'https://pm.bikewo.com',
-  'https://accounts.bikewo.com',
-  'https://portal.bikewo.com',
+  'https://bikewo.in',
+  'https://www.bikewo.in',
+  'https://crm.bikewo.in',
+  'https://pm.bikewo.in',
+  'https://accounts.bikewo.in',
+  'https://portal.bikewo.in',
 ];
 
 const localOrigins = [
